@@ -6,7 +6,7 @@ async function updateBaseline(io) {
     try {
         // As you can see there are 2 things - OneHourAgo & OneMinuteAgo -
         // the minute variable is just for testing purpose & 
-        // for production we do oneHourAgothe minute variable is just for testing purpose & for production we do oneHourAgo
+        // for production we do oneHourAgo.
         //const oneHourAgo = new Date(Date.now() - 60 * 60 * 1000);   
         const oneMinuteAgo = new Date(Date.now() - 60 * 1000);
         const result = await History.aggregate([
